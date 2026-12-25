@@ -5,6 +5,8 @@ import 'package:calculator_app/main.dart';
 
 void main() {
   Future<void> pumpCalculator(WidgetTester tester) async {
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
     await tester.view.setPhysicalSize(const Size(400, 900));
     await tester.view.setDevicePixelRatio(1);
     await tester.pumpWidget(const MyApp());
@@ -14,10 +16,6 @@ void main() {
     await tester.tap(find.widgetWithText(ElevatedButton, key));
     await tester.pump();
   }
-
-  tearDown(() {
-    // Each test gets a fresh tester view; reset the custom viewport explicitly.
-  });
 
   testWidgets('starts at zero and enters multi-digit numbers', (tester) async {
     await pumpCalculator(tester);
