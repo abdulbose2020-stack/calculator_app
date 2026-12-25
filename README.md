@@ -1,17 +1,47 @@
-# calculator_app
+# Calculator App
 
-A new Flutter project.
+A simple calculator built with Flutter and Dart. The project focuses on handling button input, updating displayed values with widget state, and performing basic arithmetic.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Addition, subtraction, multiplication, and division.
+- Decimal-point input.
+- Clear current entry (`C`) and clear all (`AC`) controls.
+- Backspace to remove the last displayed character.
+- Error display for invalid calculations and division by zero.
+- Reusable calculator buttons implemented in a separate widget.
 
-A few resources to get you started if this is your first Flutter project:
+## Calculation scope
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+The current calculation logic handles a single binary operation at a time (for example, `12 + 5`). It is a practice calculator rather than a full expression parser; operator precedence and chained expressions are not implemented.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Tech stack
+
+- Flutter
+- Dart
+- Material widgets
+
+## Run locally
+
+1. Install the [Flutter SDK](https://docs.flutter.dev/get-started/install).
+2. Clone the repository and open the project directory.
+3. Install dependencies:
+
+   ```bash
+   flutter pub get
+   ```
+
+4. Start the app:
+
+   ```bash
+   flutter run
+   ```
+
+## Project structure
+
+- `lib/main.dart` — calculator state, input handling, arithmetic, and screen layout.
+- `lib/widgets/calculator_button.dart` — reusable calculator key widget.
+
+## Project status
+
+This is a small learning project demonstrating Flutter UI composition and state updates.
