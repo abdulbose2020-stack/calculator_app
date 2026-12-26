@@ -2,6 +2,19 @@
 
 A simple calculator built with Flutter and Dart. The project focuses on handling button input, updating displayed values with widget state, and performing basic arithmetic.
 
+## Author
+
+**Abdullahi Ahmad Bose**
+
+## Screenshots
+
+The screenshots below demonstrate the calculator interface and a sample arithmetic calculation.
+
+<p align="center">
+  <img src="screenshots/01-calculator.png" alt="Calculator app interface" width="40%" />
+  <img src="screenshots/02-calculator.png" alt="Calculator app calculation display" width="40%" />
+</p>
+
 ## Features
 
 - Addition, subtraction, multiplication, and division.
